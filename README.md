@@ -4,7 +4,7 @@ I build practical AI agent skills for Chinese-speaking users — short-video cre
 
 ## Featured project
 
-- [agent-skills-cn](https://github.com/chen20004/agent-skills-cn) — 53 portable agent skills with an installer CLI, a machine-readable catalog, a structure validator and CI. Updated daily.
+- [agent-skills-cn](https://github.com/chen20004/agent-skills-cn) — 50+ portable agent skills with an installer CLI, a machine-readable catalog, a structure validator and CI. Updated daily.
 
 ## Currently
 
